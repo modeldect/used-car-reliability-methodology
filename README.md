@@ -1,23 +1,14 @@
-Model Defect — Sales-Normalized Used Car Reliability Methodology
+How to Find the Most Reliable Used Cars and Avoid Costly Model Years (NHTSA Data Guide)
 
-Live Platform: https://modeldefect.com
+When people shop for a used car, they usually search by brand name or read a handful of forum posts. The problem is that reliability often changes dramatically from one model year to the next. A sedan or SUV that was rock-solid in 2018 might have serious transmission or engine trouble in 2019.
 
-Overview Model Defect is an independent automotive research platform and car reliability database designed for used car buyers across the United States and Canada. Instead of ranking vehicles by raw complaint volume—which unfairly penalizes high-selling models—Model Defect normalizes official U.S. NHTSA safety recalls, owner complaint filings, defect investigations, and technical service bulletin records against annual sales volume and vehicle age.
+That is why we put together Model Defect, an independent research database for used car reliability ratings across the United States and Canada.
 
-How Reliability Scores Are Calculated (0–100 Scale)
+Instead of just sorting cars by total complaint counts, which always makes bestselling models look worse than niche cars, we compare official U.S. NHTSA safety recalls, owner complaints, and defect investigations against annual sales volume and vehicle age. That puts a high-volume family sedan and a low-volume crossover on the exact same playing field.
 
-Sales-Volume Normalization: Official complaints and recall counts are weighted per 100,000 vehicles sold so popular models can be compared fairly against lower-volume competitors.
-Vehicle Age Adjustment: Older model years naturally accumulate more miles on the road, so complaint rates are adjusted by years in service.
-Severity & Safety Weighting: Active safety recalls, crash-related filings, and fire reports carry higher risk weight than minor trim or convenience issues.
-Failure Mileage Windows: For every major component group, owner odometer filings are analyzed to identify the median failure mileage and typical repair window.
+We also track the mileage where common car problems actually show up. A minor electrical issue that happened at 25,000 miles was usually fixed under warranty years ago. An engine or transmission failure that spikes between 70,000 and 95,000 miles is the one that lands on the second owner's repair bill.
 
-Key Public Research Tools
+Before you put down a deposit on any vehicle, two quick habits make a big difference: check the specific model year for used cars to avoid, and run a free VIN recall check on the exact 17-digit number so you know whether an authorized dealer still owes the car a free safety repair.
 
-Most Reliable Used Cars: https://modeldefect.com/most-reliable
-Worst Used Cars to Avoid: https://modeldefect.com/worst-used-cars
-Open Safety Recalls Directory: https://modeldefect.com/recalls
-Manufacturer Warranty Extensions: https://modeldefect.com/warranty-extensions
-Common Car Problems by Model: https://modeldefect.com/problems
-OBD-II Trouble Codes Guide: https://modeldefect.com/trouble-codes
-Free 17-Digit VIN Decoder & Recall Check: https://modeldefect.com/vin-check
-Compare Car Reliability Side by Side: https://modeldefect.com/compare
+used car reliability ratings ifadesini seçin ve şu adrese bağlayın: https://modeldefect.com/
+free VIN recall check ifadesini seçin ve şu adrese bağlayın: https://modeldefect.com/vin-check
