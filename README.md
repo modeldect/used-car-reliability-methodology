@@ -10,5 +10,5 @@ We also track the mileage where common car problems actually show up. A minor el
 
 Before you put down a deposit on any vehicle, two quick habits make a big difference: check the specific model year for used cars to avoid, and run a free VIN recall check on the exact 17-digit number so you know whether an authorized dealer still owes the car a free safety repair.
 
-used car reliability ratings ifadesini seçin ve şu adrese bağlayın: https://modeldefect.com/
-free VIN recall check ifadesini seçin ve şu adrese bağlayın: https://modeldefect.com/vin-check
+Used car reliability ratings: https://modeldefect.com/
+Free VIN recall check: https://modeldefect.com/vin-check
